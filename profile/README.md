@@ -4,13 +4,22 @@
 
 <br/><br/>
 
+<a href="https://senty-phi.vercel.app"><img src="./assets/cta.svg" alt="데모 바로 가기" width="420"/></a>
+
+<br/><br/>
+
 **사람들의 말은 주가보다 먼저 움직일까요?**
 
 <br/>
 
-<a href="https://senty-phi.vercel.app"><img src="https://img.shields.io/badge/Live%20Demo-Senty-6366f1?style=for-the-badge&labelColor=0d1117&logo=vercel&logoColor=white" alt="Live Demo Senty"/></a>
 <img src="https://img.shields.io/badge/Korea%20University-%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4%20SW%20%EC%95%84%EC%B9%B4%EB%8D%B0%EB%AF%B8%208%EA%B8%B0-8b0029?style=for-the-badge&labelColor=0d1117" alt="Korea University 지능정보 SW 아카데미 8기"/>
 <img src="https://img.shields.io/badge/Period-2023.03%20~%202023.06-34a58a?style=for-the-badge&labelColor=0d1117" alt="Period 2023.03 ~ 2023.06"/>
+
+<br/><br/>
+
+<a href="https://senty-phi.vercel.app"><img src="./assets/demo.png" alt="데모 화면 미리보기. 누르면 데모로 이동합니다" width="88%"/></a>
+
+<sub>화면을 누르면 데모로 이동합니다</sub>
 
 </div>
 
